@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simcript — Simple, Clean & Open-Source Projects</title>
+  <meta name="description" content="Simcript is a collection of simple, clean, and efficient open-source projects built for learning, reuse, and the joy of coding." />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" />
+  <link rel="icon" href="https://simcript.github.io/empire/favicon.ico" />
+  <style>
+    .gradient-bg { background: linear-gradient(135deg, #1e1b4b 0%, #0f0f23 100%); }
+    .card-hover { transition: transform 0.32s ease, box-shadow 0.32s ease; }
+    .card-hover:hover { transform: translateY(-12px); box-shadow: 0 24px 48px rgba(139, 92, 246, 0.35); }
+
+    /* عنوان Simcript — حالا 100% تضمینی روی همه دستگاه‌ها دیده می‌شه */
+    .hero-title {
+      font-size: 5.5rem;
+      font-weight: 900;
+      line-height: 1;
+      background: linear-gradient(to right, #c084fc, #a78bfa, #818cf8, #60a5fa);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      text-shadow: 0 0 50px rgba(139, 92, 246, 0.6);
+      letter-spacing: -0.03em;
+    }
+    @media (min-width: 768px) {
+      .hero-title { font-size: 8.5rem; }
+    }
+  </style>
+</head>
+<body class="min-h-screen gradient-bg text-white flex flex-col">
+
+  <!-- Header -->
+  <header class="container mx-auto px-6 py-16 text-center">
+    <h1 class="hero-title mb-8">Simcript</h1>
+    <div class="text-4xl md:text-6xl font-black uppercase tracking-widest text-violet-300 mb-10 opacity-95">
+      Open Source Library
+    </div>
+    <p class="mt-8 text-xl md:text-2xl text-gray-300 max-w-4xl mx-auto leading-relaxed">
+      A collection of simple, clean, and efficient open-source projects — built for learning, reuse, and the pure joy of coding.
+    </p>
+  </header>
+
+  <!-- Projects Section -->
+  <section class="container mx-auto px-6 py-20">
+    <h2 class="text-4xl font-bold text-center mb-14">Projects</h2>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+
+      <!-- Empire -->
+      <div class="bg-white/5 backdrop-blur-lg rounded-2xl p-8 border border-white/10 card-hover">
+        <span class="block text-3xl font-bold text-gray-200 mb-3">Game Launcher</span>
+        <h3 class="text-2xl font-bold text-violet-400 mb-4">Empire</h3>
+        <p class="text-gray-300 mb-8 leading-relaxed">
+          A modern, beautiful, and fully open-source game launcher built with Electron + Vue 3 + Tailwind CSS. No ads, no tracking — just pure gaming.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4">
+          <a href="https://simcript.github.io/empire/" class="px-6 py-3 border-2 border-violet-500 text-violet-400 hover:bg-violet-500/10 rounded-lg font-medium text-center transition">
+            View Project
+          </a>
+          <a href="https://github.com/simcript/empire" class="px-6 py-3 bg-white/10 hover:bg-white/20 rounded-lg border border-white/20 transition flex items-center justify-center">
+            <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- aWay -->
+      <div class="bg-white/5 backdrop-blur-lg rounded-2xl p-8 border border-white/10 card-hover">
+        <span class="block text-3xl font-bold text-gray-200 mb-3">PHP Gateway</span>
+        <h3 class="text-2xl font-bold text-violet-400 mb-4">aWay</h3>
+        <p class="text-gray-300 mb-8 leading-relaxed">
+          A lightweight, fast, and open-source PHP gateway system that serves as a central entry point for routing requests to multiple backend services or applications.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4">
+          <a href="https://simcript.github.io/away/" class="px-6 py-3 border-2 border-violet-500 text-violet-400 hover:bg-violet-500/10 rounded-lg font-medium text-center transition">
+            View Project
+          </a>
+          <a href="https://github.com/simcript/away" class="px-6 py-3 bg-white/10 hover:bg-white/20 rounded-lg border border-white/20 transition flex items-center justify-center">
+            <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Cuter -->
+      <div class="bg-white/5 backdrop-blur-lg rounded-2xl p-8 border border-white/10 card-hover">
+        <span class="block text-3xl font-bold text-gray-200 mb-3">Laravel Link Shortener</span>
+        <h3 class="text-2xl font-bold text-violet-400 mb-4">Cuter</h3>
+        <p class="text-gray-300 mb-8 leading-relaxed">
+          A lightweight Laravel package for creating short, aesthetically pleasing URLs. Simple Composer installation, migrations, and config publishing.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4">
+          <a href="https://simcript.github.io/cuter/" class="px-6 py-3 border-2 border-violet-500 text-violet-400 hover:bg-violet-500/10 rounded-lg font-medium text-center transition">
+            View Project
+          </a>
+          <a href="https://github.com/simcript/cuter" class="px-6 py-3 bg-white/10 hover:bg-white/20 rounded-lg border border-white/20 transition flex items-center justify-center">
+            <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+          </a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="text-center mt-16">
+      <a href="https://github.com/simcript" class="inline-flex items-center gap-3 text-xl underline hover:text-violet-400 transition">
+        View All Projects on GitHub
+        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+      </a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="mt-auto py-1 text-center text-gray-400">
+    <p>© 2025 Simcript — All code is open-source and free to use</p>
+    <p class="mt-2 text-sm">Made with passion and code</p>
+  </footer>
+
+</body>
+</html>
